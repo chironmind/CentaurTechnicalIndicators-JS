@@ -4,6 +4,9 @@ Durable, append-only record of how this binding is built. **Not shipped to npm**
 (`/docs` is in `.npmignore`). Living guidance lives in `AGENTS.md` /
 `CONTRIBUTING.md` / `CLAUDE.md`; this folder is history.
 
+- `NEXT_RELEASE.md` — the June 2026 shortlist of candidate work after 1.3.0. Replaced by
+  [`../ROADMAP.md`](../ROADMAP.md) and [`../BACKLOG.md`](../BACKLOG.md), where open work now
+  lives.
 - `RELEASE_1.3.0.md` — the 1.3.0 release plan (PR-by-PR).
 - `releases/1.3.0/PR*.md` — one implementation record per landed PR
   (objective · changes · key decisions · validation). Added as each PR lands;
