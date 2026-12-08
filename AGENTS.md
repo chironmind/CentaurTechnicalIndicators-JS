@@ -47,9 +47,9 @@ When changing public APIs, preserve compatibility unless the task explicitly all
 - Use conventional-commit prefixes: `fix:`, `feat:`, `chore:`, `docs:`, `refactor:`, `test:`, `perf:` (scopes allowed, e.g. `feat(chart_trends):`; `style:` / `ci:` where apt). Keep the subject under 72 characters; reference PR/issue numbers where applicable.
 - End every commit authored with Claude Code with this trailer on its own final line:
   ```text
-  Co-Authored-By: Claude Opus 4.8 (1M context) <noreply@anthropic.com>
+  Co-Authored-By: <model name> <noreply@anthropic.com>
   ```
-  Existing lowercase `Co-authored-by:` lines for human or bot co-authors are unaffected.
+  Use the name of the model that wrote the commit, for example `Claude Fable 5.2`. Do not copy the name from an older commit. Existing lowercase `Co-authored-by:` lines for human or bot co-authors are unaffected.
 
 ## Pre-PR quality gates (must pass)
 Run these locally before opening a PR. Only `npm run build` and `node --test` are CI-enforced (via `npm test`); `cargo fmt` and `cargo clippy` are local/honor-system here.
